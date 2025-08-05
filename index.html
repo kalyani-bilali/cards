@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flex Cards</title>
+</head>
+
+<style>
+    body{
+        background-color: azure;
+    }
+    #one{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align:center;
+        column-gap: 35px;
+    }
+    #one div{
+        border: 2px solid rgba(128, 128, 128, 0.203);
+        border-top-left-radius: 10px;
+        border-top-right-radius: 10px;
+        width:200px;
+        height:300px;
+        background-color: white;
+    }
+     img{
+        border-top-left-radius: 10px;
+        border-top-right-radius: 10px;
+        width:200px;
+        height:130px;
+     }
+    button{
+        padding: 8px;
+        border-radius: 5px;
+        font-weight: bolder;
+        color: white;
+        border: none;
+    }
+</style>
+
+<body>
+     <center>
+        <h1 style="padding: 8px; border: 2px solid rgba(128, 128, 128, 0.11); border-radius: 5px; font-weight: bolder; width: 300px; background-color: white;">Our Featured Cards</h1>
+    </center>
+    <div id="one">
+        <div>
+            <img src="https://images.pexels.com/photos/618833/pexels-photo-618833.jpeg?cs=srgb&dl=pexels-sagui-andrea-200115-618833.jpg&fm=jpg ">
+            <h3 style="font-weight: bolder;">Beautiful Mountains</h3>
+            <p>Mountains are prominent natural landforms that rise.</p> 
+            <button style="background-color: blue;">View Details</button>
+        </div>
+        <div>
+            <img src="https://images.theconversation.com/files/591351/original/file-20240430-18-valn9l.jpg?ixlib=rb-4.1.0&rect=31%2C39%2C5243%2C3464&q=20&auto=format&w=320&fit=clip&dpr=2&usm=12&cs=strip">
+            <h3 style="font-weight: bolder;">Adorable Pets</h3>
+            <p>Animals that are kept and cared for primarily for and enjoyment.</p>
+            <button style="background-color: greenyellow;">Learn More</button>
+        </div>
+        <div>
+            <img src="https://cdn.psychologytoday.com/sites/default/files/styles/article-inline-half/public/field_blog_entry_images/iStock_000010229240_Small.jpg?itok=1To22BRI">
+            <h3 style="font-weight: bolder;">Friends Forever</h3>
+            <p>When you hear the world friends, all we remember is good memories.</p>
+            <button style="background-color: blue;">See More</button>
+        </div>
+        
+    </div>
+
+    
+</body>
+</html>
